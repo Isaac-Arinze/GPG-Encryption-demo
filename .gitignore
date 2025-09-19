@@ -1,0 +1,18 @@
+# Generated/compiled files
+target/
+*.class
+*.jar
+temp-app*
+working-gpg-app/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+*.log
+Thumbs.db
+
+# Git exclusion
+*.gpg
